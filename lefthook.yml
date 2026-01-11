@@ -22,11 +22,11 @@ pre-commit:
   commands:
     lint:
       glob: '*.{ts,tsx,jsx,css,md,json}'
-      run: pnpm run lint --check {staged_files}
+      run: pnpm run lint  {staged_files}
     # eslint:
     #   glob: '*.{ts,tsx,jsx}'
     #   run: bunx eslint {staged_files}
 commit-msg:
   commands:
-    commitlint:
-      run: pnpm run commitlint --edit $1
+    "lint commit message":
+      run: pnpm exec commitlint --edit $1

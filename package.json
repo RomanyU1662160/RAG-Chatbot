@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "postinstall": "bunx lefthook install"
+    "postinstall": "npx lefthook install"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.9",
