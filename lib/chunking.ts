@@ -17,6 +17,7 @@ const textSplitter = new RecursiveCharacterTextSplitter({
  */
 export async function chunkText(text: string): Promise<string[]> {
   const chunks = await textSplitter.splitText(text);
+  console.log('chunks:::>>>', chunks);
   return chunks;
 }
 
@@ -34,6 +35,8 @@ export const LoadAndChunkPDF = async (filePath: string): Promise<string[]> => {
   const loader = new PDFLoader(filePath);
   const docs = await loader.load();
   const text = docs.map((doc) => doc.pageContent).join('\n');
+  console.log('Extracted text from PDF:::>>', text);
   const chunks = await chunkText(text);
+  console.log('Generated chunks:::>>', chunks);
   return chunks;
 };

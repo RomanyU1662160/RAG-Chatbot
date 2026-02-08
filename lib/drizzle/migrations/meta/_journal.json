@@ -8,6 +8,20 @@
       "when": 1770501783635,
       "tag": "0000_cultured_frog_thor",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1770591206185,
+      "tag": "0001_windy_robbie_robertson",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1770592035349,
+      "tag": "0002_bored_fallen_one",
+      "breakpoints": true
     }
   ]
 }

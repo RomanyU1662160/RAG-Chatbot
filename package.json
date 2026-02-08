@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "postinstall": "npx lefthook install",
-    "db:migrate": "npx drizzle-kit migrate"
+    "db:migrate": "npx drizzle-kit migrate",
+    "db:generate": "npx drizzle-kit generate",
+    "db:reset": "npx drizzle-kit reset"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.9",
@@ -42,6 +44,7 @@
     "motion": "^12.25.0",
     "nanoid": "^5.1.6",
     "next": "16.1.1",
+    "pdf-parse-new": "^2.0.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "shiki": "^3.21.0",

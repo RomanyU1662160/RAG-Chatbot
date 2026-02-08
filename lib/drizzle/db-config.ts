@@ -13,6 +13,7 @@ config({
   path: '.env.local',
 });
 
+// Neon Console: https://console.neon.tech/app/projects
 const sql = neon(process.env.NEON_DATABASE_URL!);
 
 export const db = drizzle(sql);
